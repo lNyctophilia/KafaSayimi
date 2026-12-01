@@ -31529,7 +31529,7 @@ a0=J.cX(l,"version_tag")
 j=a0==null?null:B.c.aM(J.d8(a0))
 s=j!=null&&j.length!==0?10:11
 break
-case 10:s=j!=="versiyon (07.11.2026-06.08)"?12:13
+case 10:s=j!=="versiyon (01.12.2026-22.45)"?12:13
 break
 case 12:s=14
 return A.z(A.Gg(),$async$lL)
@@ -31572,7 +31572,7 @@ if(d.b===200){a0=d
 c=A.aE("current\\s*=\\s*[']([^']+)[']",!0,!1,!1).dW(A.a5y(A.a5k(a0.e)).e2(a0.w))
 if(c!=null){a0=c.b[1]
 b=a0==null?null:B.c.aM(a0)
-if(b!=null&&b.length!==0&&b!=="versiyon (07.11.2026-06.08)"){q=new A.nu(B.h0,b,null)
+if(b!=null&&b.length!==0&&b!=="versiyon (01.12.2026-22.45)"){q=new A.nu(B.h0,b,null)
 s=1
 break}}}p=4
 s=26
@@ -96396,7 +96396,7 @@ i=A.b2(8)
 h=n.c
 h.toString
 h=A.X(h).ok.Q
-i=A.arR(A.rL(!1,i,!0,new A.bR(B.kK,A.bg("versiyon (07.11.2026-06.08)",m,m,m,h==null?m:h.Kq(B.aJ.eo(0.6),12),m,m),m),m,!0,m,m,m,m,m,new A.axH(n),m,m,m,m),"Bas\u0131l\u0131 tutarak \xf6nbelle\u011fi temizleyip yenileyin")
+i=A.arR(A.rL(!1,i,!0,new A.bR(B.kK,A.bg("versiyon (01.12.2026-22.45)",m,m,m,h==null?m:h.Kq(B.aJ.eo(0.6),12),m,m),m),m,!0,m,m,m,m,m,new A.axH(n),m,m,m,m),"Bas\u0131l\u0131 tutarak \xf6nbelle\u011fi temizleyip yenileyin")
 h=A.c_(m,m,B.m,B.cN,m,m,m,1,m,m,m,m,80)
 s=t.p
 r=A.cs(A.b([B.MQ,B.mF,A.amO(m,m,m,B.cg,m,m,!0,m,B.abq,B.aE,m,m,B.ay,B.aQ)],s),B.w,B.p,B.aA,0)
@@ -109666,7 +109666,7 @@ B.aga=new A.bq("B\xfcy\xfctmek i\xe7in dokunun",null,B.afn,null,null,null,null,n
 B.Sd=s([B.N3,B.ja,B.aga],t.p)
 B.a7N=new A.n8(B.ae,B.p,B.aA,B.w,null,B.b6,null,0,B.Sd,null)
 B.bL=new A.cy(10,null,null,null)
-B.agi=new A.bq("Uygulaman\u0131z g\xfcncel (versiyon (07.11.2026-06.08)). En son s\xfcr\xfcm\xfc kullan\u0131yorsunuz.",null,B.bN,null,null,null,null,null,null)
+B.agi=new A.bq("Uygulaman\u0131z g\xfcncel (versiyon (01.12.2026-22.45)). En son s\xfcr\xfcm\xfc kullan\u0131yorsunuz.",null,B.bN,null,null,null,null,null,null)
 B.LH=new A.l0(1,B.cQ,B.agi,null)
 B.TK=s([B.qn,B.bL,B.LH],t.p)
 B.a7O=new A.n8(B.ae,B.p,B.x,B.w,null,B.b6,null,0,B.TK,null)

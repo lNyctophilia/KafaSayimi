@@ -47,11 +47,19 @@
     // localStorage SİLİNMEZ, sadece tarayıcı web varlıkları (JS, WASM, CSS) silinir.
     window.performHardCacheClear = async function() {
       try {
-        // 1. Tüm CacheStorage depolarını temizle (main.dart.js, canvaskit, fontlar, vb.)
-        if ('caches' in window) {
-          const cacheKeys = await caches.keys();
-          await Promise.all(cacheKeys.map(function(k) { return caches.delete(k); }));
-          console.log('[KafaSayimi] CacheStorage tamamen temizlendi:', cacheKeys);
+        // 1. Yalnızca bu uygulamaya ait CacheStorage kayıtlarını temizle (diğer PWA'ları koru)
+        const base = new URL('.', document.baseURI);
+        if ('caches' in window && base.pathname !== '/') {
+          for (const name of await caches.keys()) {
+            const cache = await caches.open(name);
+            for (const request of await cache.keys()) {
+              const url = new URL(request.url);
+              if (url.origin === base.origin && url.pathname.startsWith(base.pathname)) {
+                await cache.delete(request);
+              }
+            }
+          }
+          console.log('[KafaSayimi] CacheStorage (uygulama kapsamı) temizlendi.');
         }
       } catch (e) {
         console.warn('[KafaSayimi] CacheStorage temizleme hatası:', e);
